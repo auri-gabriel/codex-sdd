@@ -75,6 +75,10 @@ The rules are defaults. Existing project conventions and explicit user requireme
 
 This repository is a starting point. Projects MAY add rules for their language, framework, compliance obligations, security model, deployment environment, or team conventions. Keep additions focused and document why they are needed.
 
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+
 ## Contributing
 
 1. Create a focused branch.
