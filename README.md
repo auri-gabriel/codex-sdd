@@ -1,8 +1,8 @@
 # Codex SDD
 
-Generic specification-driven development configuration for Codex.
+Software-engineering-focused specification-driven development (SDD) workflow for code.
 
-Codex SDD provides reusable project instructions, engineering rules, and workflow skills for planning, implementing, reviewing, and validating software changes. It is language-, framework-, and platform-agnostic.
+Codex SDD provides reusable project instructions, engineering standards, and workflow skills for planning, implementing, reviewing, and validating code changes. It applies the standards defined in the workflow while remaining language-, framework-, and platform-agnostic.
 
 ## Why use it?
 
