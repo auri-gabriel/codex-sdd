@@ -1,0 +1,18 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local environment and generated task artifacts
+.env
+.env.*
+!.env.example
+tasks/
+
+# Common build and coverage output
+build/
+dist/
+target/
+coverage/
+*.log
